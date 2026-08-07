@@ -1,0 +1,18 @@
+Employee Attrition Prediction System - AWS Architecture
+
+[User]
+   |
+   v
+[Streamlit Web App]
+   |
+   v
+[Amazon S3 - Dataset + Model Storage]
+   |
+   v
+[Amazon SageMaker - Training and Deployment]
+   |
+   v
+[Model Endpoint]
+   |
+   v
+[Streamlit App Prediction Output]
